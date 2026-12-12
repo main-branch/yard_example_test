@@ -5,6 +5,14 @@
 
 # Changelog
 
+## [0.2.3](https://github.com/main-branch/yard_example_test/compare/v0.2.2...v0.2.3) (2026-12-12)
+
+
+### Other Changes
+
+* Add .gitattributes to check out files with LF line endings ([e80e75f](https://github.com/main-branch/yard_example_test/commit/e80e75f33f3192385a776aeffd58929464a6d08d))
+* Require main_branch_shared_rubocop_config 0.1.4 or later ([77af8d4](https://github.com/main-branch/yard_example_test/commit/77af8d4eb1983bb74cc0ef41ebfb87e57ba8389e))
+
 ## [0.2.2](https://github.com/main-branch/yard_example_test/compare/v0.2.1...v0.2.2) (2026-04-24)
 
 

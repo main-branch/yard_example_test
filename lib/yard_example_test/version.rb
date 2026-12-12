@@ -3,5 +3,5 @@
 module YardExampleTest
   # The current gem version
   # @return [String] the current gem version.
-  VERSION = '0.2.2'
+  VERSION = '0.2.3'
 end
